@@ -1,0 +1,11 @@
+# Python data stuff
+*.db
+.ipynb_checkpoints
+__pycache__
+
+# Distribution/packaging
+*.egg-info/
+build/
+
+# Notebook dir (should be empty, use subdir of caiman_data instead)
+/notebooks
